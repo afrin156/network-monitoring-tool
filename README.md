@@ -1,14 +1,17 @@
-# Python-Based Network Monitoring & Troubleshooting Prototype
+# Network Security & Firewall Configuration Lab
 
-Checks DNS, ping and TCP ports, suggests a likely cause and saves a CSV report.
+A simulated network with 22 end devices across 3 departments and a server segment.
 
-**Tech:** Python, Nmap, Wireshark, TCP/IP
+## Technologies
+Cisco Packet Tracer, pfSense, TCP/IP, VLANs, ACLs
 
-## Run
-```bash
-sudo apt install nmap iputils-ping
-pip install -r requirements.txt
-python netcheck.py google.com 127.0.0.1 --ports 53,80,443
-pytest
-```
-Lab exercises: `docs/wireshark_nmap_lab.md`
+## Security Policy
+- IT can reach all segments
+- HR and Finance cannot reach each other or start connections to IT
+- HR and Finance can access only HTTP on the server
+
+## Files
+- `configs/`: switch and router commands
+- `docs/build_guide.md`: Packet Tracer setup
+- `docs/pfsense_guide.md`: pfSense setup
+- `docs/test_cases.md`: 13 test cases
